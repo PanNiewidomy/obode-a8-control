@@ -51,7 +51,7 @@ Requirements: Python 3.9+, `paho-mqtt` 2.x, a robot bound to your vendor account
 and internet access.
 
 ```bash
-git clone https://github.com/<you>/obode-a8-control.git
+git clone https://github.com/panniewidomy/obode-a8-control.git
 cd obode-a8-control
 pip install -r requirements.txt
 cp config.example.json config.json
