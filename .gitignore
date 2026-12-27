@@ -1,0 +1,24 @@
+# local configuration and credentials (never commit these)
+config.json
+secrets/*
+!secrets/.gitkeep
+*.pem
+tokens*.json
+
+# analysis dumps and vendor artifacts (may contain credentials or private data)
+*.har
+*.pcap*
+*.apk
+*.zip
+panel/
+*.log
+
+# generated map exports (home layout)
+map*.json
+*.pgm
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

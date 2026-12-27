@@ -1,0 +1,14 @@
+{
+  "api_base": "https://euprod.mzrobo.com",
+  "map_api": "https://api-euca.midea.com",
+  "oauthClientId": "4f81da14dafda0ba86442dff4d03467a",
+  "userId": "REPLACE_WITH_OWNER_ID",
+  "deviceId": "REPLACE_WITH_DEVICE_ID",
+  "productId": "REPLACE_WITH_PRODUCT_ID",
+  "xToken": "REPLACE_WITH_PANEL_X_TOKEN",
+  "mqtt": {
+    "host": "connect-de-prod.mzrobo.com",
+    "port": 8883
+  },
+  "clientId": "obode-cli"
+}
